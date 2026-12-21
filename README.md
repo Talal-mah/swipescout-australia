@@ -17,7 +17,7 @@
 
 ## What is covered
 
-133 offers, collected on 22 December 2026 from the public websites of American Express, NAB, CommBank.
+210 offers, collected on 22 December 2026 from the public websites of American Express, NAB, CommBank, Latitude, Mastercard.
 Coverage is partial and differs by bank.
 
 > [!IMPORTANT]
