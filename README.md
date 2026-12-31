@@ -17,7 +17,7 @@
 
 ## What is covered
 
-213 offers, collected on 29 December 2026 from the public websites of American Express, NAB, CommBank, Latitude, Mastercard, Westpac, St.George, Bendigo Bank.
+190 offers, collected on 29 December 2026 from the public websites of American Express, NAB, CommBank, Latitude, Mastercard, Westpac, St.George, Bendigo Bank.
 Coverage is partial and differs by bank.
 
 > [!IMPORTANT]
